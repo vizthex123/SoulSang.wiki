@@ -1,4 +1,4 @@
-![](https://github.com/RadianceDevelopment/SoulSang/blob/master/Items/Accessories/LifeRegenerator.png)
+![](https://github.com/RadianceDevelopment/SoulSang/blob/master/Items/Accessories/SoulRegen.png)
 
 The Soul Regenerator is an early-game upgrade to the [Band of Regeneration](https://terraria.gamepedia.com/Band_of_Regeneration) which gives twice as much life regeneration.
 
