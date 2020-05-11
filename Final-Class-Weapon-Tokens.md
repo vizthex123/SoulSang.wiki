@@ -1,4 +1,4 @@
-Each Moon Lord drop can be turned into a Final Token of that weapon's damage type (magic, melee, ranged, or summoning) which can be used to make the True Combatant's Essence.
+Each Moon Lord drop can be turned into a Final Token of that weapon's damage type (magic, melee, ranged, or summoning) which can be used to make the [True Combatant's Essence](https://github.com/RadianceDevelopment/SoulSang/wiki/Combatant's-Essences).
 
 That is currently their only use (and they can't be changed back), so don't make any extras.
 
