@@ -10,3 +10,5 @@ Note 2: There are 3 custom recipe groups for items dropped by the Moon Lord (Fin
 For now, you can make tokens (out of any of the drops) that can be used in the recipe
 
 They're only used in 1 recipe, but should you wonder what can be used you know now.
+
+I also recommend seeing what [this mod changes in vanilla](https://github.com/RadianceDevelopment/SoulSang/wiki/Vanilla-Changes)
