@@ -21,6 +21,6 @@ Tier 2 - T1 Essence, 10 Monster Souls, and 3 Rubies at an Anvil
 
 Tier 3 - T2 Essence, 15 Monster Souls, and 3 Hellstone Bars at an Anvil
 
-Tier 4 - T3 Essence, 20 Monster Souls, and 4 Shroomite Bars at a Mythril Anvil
+Tier 4 - T3 Essence, 20 Monster Souls, and 4 Shroomite Bars (or 8 Spectre Bars) at a Mythril Anvil
 
 Tier 5 - T4 Essence, 25 Monster Souls, and 5 Solar Fragments at an Ancient Manipulator
