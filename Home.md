@@ -1,13 +1,11 @@
-Welcome to the Wiki for Upgradable Gear!
+Welcome to the Wiki for Soul Sanguisuge!
 
 This documents everything in the mod.
 
-Current content:
+Current content can be found on the sidebar to the right
 
-Monster Souls: The most basic item. Used to craft everything from this mod. Currently crafted with mob drops (rare/higher tier ones give more Souls), but are planned to drop from enemies when I can add the code for that
+Note that this Wiki is still WIP, so not everything might be listed
 
-Soul Sword (Tier 1 - 10, Ichor, and Cursed)
+Note 2: There are 3 custom recipe groups for items dropped by the Moon Lord (Final Melee Weapon, Final Magic Weapon, Final Ranged Weapon, and Final Summon Weapon). {Groups still WIP}
 
-Warrior's Essence (Tiers 1 - 6 of a planned 10)
-
-Soul Banks: Stores 25 of a coin in an item (so that in Softcore, you don't lose them {really only use before getting a Piggy Bank though}). Stacks to 40)
+They're only used in 1 recipe, but should you wonder what can be used you know now.
