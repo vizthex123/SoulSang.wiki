@@ -6,13 +6,13 @@ Tier 1 - +5% ranged damage
 
 Tier 2 - +10% ranged damage, +3% ranged critical chance
 
-Tier 3 - 
+Tier 3 - +15% ranged damage, +5 ranged critical chance
 
-Tier 4 - 
+Tier 4 - +20% ranged damage, +8 ranged critical chance
 
-Tier 5 -
+Tier 5 - +25% ranged damage, +12% ranged critical chance
 
-
+Reduced ammo usage is planned, but not yet implemented. Until then, the critical chance is boosted to compensate
 
 _Recipes:_
 
