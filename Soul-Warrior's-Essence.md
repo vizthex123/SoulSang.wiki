@@ -4,13 +4,13 @@ _Current stats:_
 
 Tier 1 - +5% Melee Damage
 
-Tier 2 - +10% Melee Damage, +3% Melee Speed
+Tier 2 - +10% Melee Damage, +5% Melee Speed
 
-Tier 3 - +15% Melee Damage, +3 Melee Critical Chance, +5% Melee Speed
+Tier 3 - +15% Melee Damage, +3 Melee Critical Chance, +10% Melee Speed
 
-Tier 4 - +20% Melee Damage, +5% Melee Critical Chance, +8% Melee Speed
+Tier 4 - +20% Melee Damage, +5% Melee Critical Chance, +15% Melee Speed
 
-Tier 5 - +25% Melee Damage, +10% Melee Critical Chance, +12% Melee Speed
+Tier 5 - +25% Melee Damage, +10% Melee Critical Chance, +20% Melee Speed
 
 
 _Recipes:_
