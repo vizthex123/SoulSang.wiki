@@ -2,7 +2,7 @@ These two items comprise the final tier of the class-based accessories.
 
 ### Combatant's Essence
 
-The Combatant's Essence will increase all damage by 50%, all critical chance by 20%, reduce Mana cost by 25%, increase melee speed by 20%, and give +8 minion slots
+The Combatant's Essence will increase all damage by 50%, all critical chance by 20%, reduce Mana cost by 25%, increase melee speed by 30%, and gives +8 minion slots
 
 Recipe: T5 [Mage](https://github.com/RadianceDevelopment/SoulSang/wiki/Soul-Mage's-Essence), [Ranger (Sniper's)](https://github.com/RadianceDevelopment/SoulSang/wiki/Soul-Sniper's-Essence), and [Warrior's Essence](https://github.com/RadianceDevelopment/SoulSang/wiki/Soul-Warrior's-Essence), T6 [Summoner's Essence](https://github.com/RadianceDevelopment/SoulSang/wiki/Soul-Summoner's-Essence), 250 Monster Souls, and 5 Luminite Bars at an Ancient Manipulator
 
