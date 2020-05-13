@@ -8,7 +8,9 @@ Recipe: Flesh Knuckles + Feral Claws at a Tinkerer's Workbench
 
 Increases melee speed by 16% and defense by 5
 
-Recipes: Flesh Knuckles + Feral Claws + 75 Souls at a Tinkerer's Workbench
+Recipes:
+
+Flesh Knuckles + Feral Claws + 75 Souls at a Tinkerer's Workbench
 
 OR
 
