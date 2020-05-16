@@ -10,4 +10,4 @@ Recipe: T5 [Mage](https://github.com/RadianceDevelopment/SoulSang/wiki/Soul-Mage
 
 The True Combatant's Essence will increase all damage by 100%, all critical chance by 30%, reduce Mana cost by 40%, increase melee speed by 50%, and give +10 minion slots
 
-Recipe: Combatant's Essence, 1 of each [Final Token](https://github.com/RadianceDevelopment/SoulSang/wiki/Final-Class-Weapon-Tokens), 500 Monster Souls, 10 Luminite Bars, 25 of each Pillar Fragment (Solar, Nebula, Vortex, and Stardust)
+Recipe: Combatant's Essence, 1 of each [Final Token](https://github.com/RadianceDevelopment/SoulSang/wiki/Final-Class-Weapon-Tokens), 1 T3 [Soul Targeter](https://github.com/RadianceDevelopment/SoulSang/wiki/Soul-Targeters) 500 Monster Souls, 10 Luminite Bars, 25 of each Pillar Fragment (Solar, Nebula, Vortex, and Stardust)
