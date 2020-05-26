@@ -27,6 +27,9 @@ Upgrade Healing Potions into Greater Healing Potions
 - 4:4 as with the other recipes, costs 4 Pixie Dust instead of 3 + 1 Crystal Shard
 
 
+Craftable Thorns Potion if playing in a Crimson World (1 Bottled Water, 1 Vertebrae, 1 Deathweed, 3 Cactus, 2 Stingers at a Bottle)
+
+
 Craftable Guide Voodoo Doll (Clothier Voodoo Doll + 5 Hellstone Bars at a Demon Altar)
 
 ### Planned Changes:
