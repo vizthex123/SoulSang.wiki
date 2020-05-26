@@ -5,21 +5,29 @@ There may be more things that get changed, so please refer back to this page eve
 Craftable Giant Harpy Feather (10 Feathers + 10 Monster Souls)
 - Its stats are slightly better than Angel Wings, so it only costs a bit more to make than them
 
+
 Convert Light Shards to Dark Shards and vica versa
+
 
 Convert Souls of Light to Souls of Night and vica vers
 
+
 Recipe for the Slime Staff - 5 Monster Souls and 7 Gel at a Workbench
+
 
 Craftable informational fishing accessories
 - Basically only because you need them for the Cell Phone and fishing is dumb
 
+
 Craft Turtle Armour with Chlorophyte Armour
 - Not sure why this isn't in the vanilla game. Both cost the same amount of bars so...
+
 
 Upgrade Healing Potions into Greater Healing Potions
 - 4:4 as with the other recipes, costs 4 Pixie Dust instead of 3 + 1 Crystal Shard
 
+
+Craftable Guide Voodoo Doll (Clothier Voodoo Doll + 5 Hellstone Bars at a Demon Altar)
 
 ### Planned Changes:
 
