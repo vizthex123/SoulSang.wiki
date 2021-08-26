@@ -1,5 +1,7 @@
 ### Items
 - [[Mob Soul]]
+- [[Potions]]
+- [[Soul Fish]]
 
 ### Weapons
 - [[Soul Sword]]
