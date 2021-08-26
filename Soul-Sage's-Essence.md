@@ -1,0 +1,3 @@
+The **Soul Sage's Essence** will increase all damage by 75%, all critical chance by 20%, reduce Mana cost by 30%, increase melee speed by 35%, and gives +10 minion slots
+
+Recipe: [[Soul Master's Essence]], [[Final Mage|Final Token]], [[Sniper|Final Token]], [[Summoner|Final Token]], and [[Warrior Token|Final Token]], [[Soul Targeter T3|Soul Targeter]], 500 [[Mob Souls|Mob Soul]], 25 of each Stellar Fragment, and 10 Luminite Bars at an Ancient Manipulator.
