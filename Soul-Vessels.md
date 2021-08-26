@@ -25,6 +25,6 @@ When equipped, it increases the player's maximum health by 25
 ## Soul Vessel
 ![](https://github.com/RadianceDevelopment/SoulSang/blob/master/Items/Accessories/SoulVessel.png)
 
-The Soul Vessel itself can be crafted with all 3 Fragments and 5 Ectoplasm at an Ancient Manipulator.
+The Soul Vessel itself can be crafted with all 3 Fragments and 5 Ectoplasm at a Tinkerer's Workbench.
 
-When equipped, it increases the player's maximum health by 100
+When equipped, it increases the player's maximum health by 50
