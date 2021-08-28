@@ -1,7 +1,10 @@
-![](https://github.com/RadianceDevelopment/SoulSang/blob/master/Items/Accessories/SoulRegen.png)
+![](https://github.com/vizthex123/SoulSang/blob/master/Items/Accessories/SoulRegenerator.png)
 
-The Soul Regenerator is an early-game upgrade to the [Band of Regeneration](https://terraria.gamepedia.com/Band_of_Regeneration) which gives twice as much life regeneration (1 per second instead of 0.5)
+The Soul Regenerator is a mid-hardmode upgrade to the [[Rudimentary Soul Regenerator]].
 
-It can be crafted with 1 Band of Regeneration and 20 Monster Souls at an Anvil.
+Provides better health regeneration and 125 max health when equipped.
 
-It can be upgraded into the [Life Regenerator](https://github.com/RadianceDevelopment/SoulSang/wiki/Life-Regenerator)
+It can be crafted with 1 [[Soul Vessel|Soul Vessels]], 1 [[Rudimentary Soul Regenerator]], and 3 Hallowed Bars at Tinkerer's Workbench.
+
+
+It can be upgraded into the [[Mythical Regenerator]].
