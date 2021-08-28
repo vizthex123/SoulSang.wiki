@@ -3,3 +3,5 @@
 A quest fish that can be caught anywhere.
 
 Quest appears in hardmode.
+
+_Conceptualized & dedicated to Xorger128_
