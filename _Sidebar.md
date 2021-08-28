@@ -24,7 +24,7 @@
 - [[Rudimentary Soul Regenerator]]
 - [[Soul Vessels]]
 - [[Soul Regenerator]]
-- [[Mythic Regenerator]]
+- [[Mythical Regenerator]]
 
 ### Mage
 
@@ -39,4 +39,4 @@
 
 ### Summoner
 - [[Scarab Necklace]]
-- [[Soulified Scarab Necklace]]
+- [[Scarab-Soul Necklace]]
