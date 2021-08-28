@@ -1,9 +1,9 @@
-### Items
-- [[Mob Soul]]
+## Items
+- [[Monster Soul]]
 - [[Potions]]
 - [[Soul Fish]]
 
-### Weapons
+## Weapons
 - [[Soul Sword]]
 - [[Soul Bow]]
 
@@ -21,8 +21,8 @@
 - [[Soul Targeter]]
 
 ### Health
-- [[Soul Vessels]]
 - [[Rudimentary Soul Regenerator]]
+- [[Soul Vessels]]
 - [[Soul Regenerator]]
 - [[Mythic Regenerator]]
 
@@ -35,6 +35,7 @@
 
 
 ### Ranged
+
 
 ### Summoner
 - [[Scarab Necklace]]
