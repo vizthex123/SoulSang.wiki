@@ -1,15 +1,19 @@
-The Soul Sword ![](https://github.com/RadianceDevelopment/UpgradableGear/blob/master/Items/Weapons/SoulSword_T1.png) is the most basic weapon in the mod, with the basic version costing 5 Monster Souls and a Copper Shortsword to craft.
+The **Soul Sword** is the most basic weapon in the mod, with the basic version costing 5 Monster Souls and a Copper Shortsword to craft.
 
 All of them are crafted at a Workbench (will be at a Soul Infuser when implemented)
 
 It functions as a basic starter weapon, which can be upgraded over time.
 
-All swords including and after Tier 5 will auto-swing
+The tier 3 specialized swords auto-swing.
 
+## Tier 1
+![](https://github.com/vizthex123/SoulSang/blob/master/Items/Weapons/SoulSword_T1.png)
 
-Its base stats are:
+**Crafting Recipe: 12 [[Monster Souls|Monster Soul]] @ Workbench**
 
-`8 Damage`
+_Stats:_
+
+`11 Damage`
 
 `4% Critical Chance (default for every weapon in Terraria)`
 
@@ -17,14 +21,14 @@ Its base stats are:
 
 `27 (Average) Use Time`
 
-# Tier 2 
-![](https://github.com/RadianceDevelopment/UpgradableGear/blob/master/Items/Weapons/SoulSword_T2.png)
+## Tier 2 
+![](https://github.com/vizthex123/SoulSang/blob/master/Items/Weapons/SoulSword_T2.png)
 
-**Crafting Recipe: T1 Sword, 10 Monster Souls**
+**Crafting Recipe: T1 Sword + 6 [[Monster Souls|Monster Soul]] @ Anvil**
 
 _Stats:_
 
-`12 Damage`
+`25 Damage`
 
 `4% Critical Chance`
 
@@ -33,151 +37,62 @@ _Stats:_
 `25 (Fast) Use Time`
 
 # Tier 3
-![](https://github.com/RadianceDevelopment/UpgradableGear/blob/master/Items/Weapons/SoulSword_T3.png)
+![](https://github.com/vizthex123/SoulSang/blob/master/Items/Weapons/SoulSword_T3.png)
 
-**Crafting Cost: T2 Sword, 15 Monster Souls**
+**Crafting Cost: Cursed and Ichor Sword + 12 [[Monster Souls|Monster Soul]] @ Ancient Manipulator**
 
 Stats:
 
-`15 Damage`
+`200 Damage`
 
-`4% Critical Chance`
+`5% Critical Chance`
 
-`4 (Weak) Knockback`
+`5 (Average) Knockback`
 
-`25 (Fast) Use Time`
+`5 (Insanely Fast) Use Time`
 
-# Tier 4
-![](https://github.com/RadianceDevelopment/UpgradableGear/blob/master/Items/Weapons/SoulSword_T4.png)
+`Auto Reuse`
 
-**Crafting Recipe: T3 Sword, 20 Monster Souls, 3 Rubies**
+Inflicts [Cursed Inferno](https://terraria.fandom.com/wiki/Cursed_Inferno) for 7 seconds 50% of the time   
+Inflicts [Ichor](https://terraria.fandom.com/wiki/Ichor_(debuff)) for 5 seconds 50% of the time
 
-_Stats:_
+Planned to also shoot a ghost orb projectile:
+![](https://github.com/vizthex123/SoulSang/blob/master/Projectiles/GhostOrb.png)
 
-`22 Damage`
+# Cursed
+![](https://github.com/vizthex123/SoulSang/blob/master/Items/Weapons/SoulSword_Cursed.png)
 
-`4% Critical Chance`
-
-`4 (Weak) Knockback`
-
-`22 (Fast) Use Time`
-
-# Tier 5
-![](https://github.com/RadianceDevelopment/UpgradableGear/blob/master/Items/Weapons/SoulSword_T5.png)
-
-**Crafting Recipe: T4 Sword, 30 Monster Souls, 3 Hellstone Bars**
+**Crafting Recipe: T2 Sword + 150 [[Monster Souls|Monster Soul]] + 10 Cursed Flames @ Mythril Anvil**
 
 _Stats:_
 
 `30 Damage`
 
-`6% Crit Chance`
-
-`5 (Average) Knockback`
-
-`18 (Very Fast) Use Time`
-
-Inflicts [On Fire!](https://terraria.gamepedia.com/On_Fire!) for 2 seconds 33% of the time
-
-# Tier 6
-![](https://github.com/RadianceDevelopment/UpgradableGear/blob/master/Items/Weapons/SoulSword_T6.png)
-
-**Crafting Recipe: T5 Sword, 42 Monster Souls, 7 Cobalt or Palladium Bars**
-
-Stats:
-
-`42 Damage`
-
-`8% Critical Chance`
-
-`6 (Average) Knockback`
-
-`23 (Fast) Use Time`
-
-Heals equal to damage dealt divided by 10
-
-Inflicts On Fire! for 4 seconds 33% of the time
-
-# Tier 7
-![](https://github.com/RadianceDevelopment/UpgradableGear/blob/master/Items/Weapons/SoulSword_T7.png)
-
-**Crafting Recipe: T6 Sword, 60 Monster Souls, 5 Adamantite or Titanium Bars, 1 Frost Core**
-
-Stats:
-
-`55 Damage`
-
-`10% Critical Chance`
-
-`7 (Strong) Knockback`
-
-`21 (Fast) Use Time`
-
-Heals equal to damage dealt divided by 9
-
-Inflicts [Frostburn](https://terraria.gamepedia.com/Frostburn) for 3 Seconds 50% of the time
-
-Launches a ghostly projectile when swung (still WIP)
-
-# Tier 8
-![](https://github.com/RadianceDevelopment/UpgradableGear/blob/master/Items/Weapons/SoulSword_T8.png)
-
-**Crafting Recipe: T7 Sword, 75 Monster Souls, 7 Chlorophyte Bars, 5 Souls of Fright, 5 Souls of Might, 5 Souls of Sight**
-
-`70 Damage`
-
 `12% Critical Chance`
 
-`7 (Strong) Knockback`
+`3 (Very Weak) Knockback`
 
-`19 (Very Fast) Use Time`
+`10 (Very Fast) Use Time`
 
-Heals equal to damage dealt divided by 8
+`Auto Reuse`
 
-Inflicts [Frostburn](https://terraria.gamepedia.com/Frostburn) for 5 seconds 50% of the time
+Inflicts [Cursed Inferno](https://terraria.fandom.com/wiki/Cursed_Inferno) for 5 seconds 50% of the time.
 
-Launches a ghostly projectile when swung (still WIP)
+# Ichor
+![](https://github.com/vizthex123/SoulSang/blob/master/Items/Weapons/SoulSword_Ichor.png)
 
-# Tier 9
-![](https://github.com/RadianceDevelopment/UpgradableGear/blob/master/Items/Weapons/SoulSword_T9.png)
+**Crafting Recipe: T2 Sword + 150 [[Monster Souls|Monster Soul]] + 10 Ichor @ Mythril Anvil**
 
-**Crafting Recipe: 1 Terra Blade, T8 Sword, 100 Monster Souls, 10 Spectre or Shroomite Bars**
+_Stats:_
 
-Stats:
+`33 Damage`
 
-100 Damage
+`10% Crit Chance`
 
-14% Critical Chance
+`3 (Very Weak) Knockback`
 
-8 (Very Strong) Knockback
+`12 (Very Fast) Use Time`
 
-15 (Very Fast) Use Time
+`Auto Reuse`
 
-Heals equal to damage dealt divided by 7
-
-Inflicts [Frostburn](https://terraria.gamepedia.com/Frostburn) and [On Fire!](https://terraria.gamepedia.com/On_Fire!) for 6 seconds 33% (50% for On Fire) of the time
-
-Launches a ghostly projectile when swung (still WIP)
-
-# Tier 10
-![](https://github.com/RadianceDevelopment/UpgradableGear/blob/master/Items/Weapons/SoulSword_T10.png)
-
-**Crafting Recipe: 1 Meowmere, 1 T9 Sword, 250 Monster Souls. Crafted at an [Ancient Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator)**
-
-Stats:
-
-225 Damage
-
-20% Critical Chance
-
-10 (Very Strong) Knockback
-
-10 (Very Fast) Use Time
-
-Heals equal to damage dealt divided by 5
-
-Inflicts Frostburn and On Fire! 50% of the time (Frostburn lasts for 7 seconds, On Fire! for 10)
-
-Enemies drop extra money when killed (inflicts [Midas](https://terraria.gamepedia.com/Midas) 100% of the time for 5 minutes to achieve this)
-
-Launches 2 ghostly projectiles when swung (still WIP)
+Inflicts [Ichor](https://terraria.fandom.com/wiki/Ichor_(debuff)) for 3 seconds 50% of the time
