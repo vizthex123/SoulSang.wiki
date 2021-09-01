@@ -13,7 +13,7 @@ The tier 3 specialized swords auto-swing.
 
 _Stats:_
 
-`11 Damage`
+`12 Damage`
 
 `4% Critical Chance (default for every weapon in Terraria)`
 
@@ -24,13 +24,13 @@ _Stats:_
 ## Tier 2 
 ![](https://github.com/vizthex123/SoulSang/blob/master/Items/Weapons/SoulSword_T2.png)
 
-**Crafting Recipe: T1 Sword + 6 [[Monster Souls|Monster Soul]] @ Anvil**
+**Crafting Recipe: T1 Sword + 5 Rubies or 1 Diamond + 6 [[Monster Souls|Monster Soul]] @ Anvil**
 
 _Stats:_
 
 `25 Damage`
 
-`4% Critical Chance`
+`6% Critical Chance`
 
 `3 (Very weak) Knockback`
 
@@ -39,7 +39,7 @@ _Stats:_
 # Tier 3
 ![](https://github.com/vizthex123/SoulSang/blob/master/Items/Weapons/SoulSword_T3.png)
 
-**Crafting Cost: Cursed and Ichor Sword + 12 [[Monster Souls|Monster Soul]] @ Ancient Manipulator**
+**Crafting Cost: Cursed and Ichor Sword + 24 [[Monster Souls|Monster Soul]] @ Ancient Manipulator**
 
 Stats:
 
@@ -49,7 +49,7 @@ Stats:
 
 `5 (Average) Knockback`
 
-`5 (Insanely Fast) Use Time`
+`10 (Very Fast) Use Time`
 
 `Auto Reuse`
 
@@ -89,9 +89,9 @@ _Stats:_
 
 `10% Crit Chance`
 
-`3 (Very Weak) Knockback`
+`5 (Average) Knockback`
 
-`12 (Very Fast) Use Time`
+`15 (Very Fast) Use Time`
 
 `Auto Reuse`
 
