@@ -1,3 +1,5 @@
+*Be sure to check out the new [Fandom wiki](https://raddev.fandom.com/wiki/Radiance_Development_Wiki)!*
+
 Welcome to the wiki for Soul Sanguisuge!
 
 This documents everything in the mod.
